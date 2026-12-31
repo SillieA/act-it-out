@@ -62,7 +62,16 @@ const cards = [
     "Teenage Dirtbag – Wheatus", "Murder on the Dancefloor – Sophie Ellis-Bextor", "Dakota – Stereophonics",
     "Fairytale of New York – The Pogues", "Merry Christmas Everybody – Slade", "Last Christmas – Wham!",
     "The EastEnders theme", "The Coronation Street theme", "The Match of the Day theme",
-    "The Doctor Who theme", "The Countdown clock music"
+    "The Doctor Who theme", "The Countdown clock music",
+    "YMCA – Village People", "Macarena – Los del Río", "Dancing Queen – ABBA",
+    "Mamma Mia – ABBA", "Livin' on a Prayer – Bon Jovi", "I Want It That Way – Backstreet Boys",
+    "...Baby One More Time – Britney Spears", "Single Ladies – Beyoncé", "Happy – Pharrell Williams",
+    "Let It Go – Frozen", "My Heart Will Go On – Celine Dion", "Eye of the Tiger – Survivor",
+    "Seven Nation Army – The White Stripes", "Gangnam Style – PSY", "Baby Shark",
+    "All I Want for Christmas Is You – Mariah Carey", "Don't Stop Believin' – Journey", "I Will Survive – Gloria Gaynor",
+    "Ghostbusters – Ray Parker Jr.", "The Star Wars theme", "The Mission: Impossible theme",
+    "The James Bond theme", "The Harry Potter theme", "The Jaws theme",
+    "The Simpsons theme"
   ].map(prompt => ({ category: "Hum it", prompt })),
   ...[
     "David Attenborough", "Gordon Ramsay", "Mary Berry", "Paul Hollywood", "Claudia Winkleman",
@@ -74,7 +83,12 @@ const cards = [
     "Cheryl", "Robbie Williams", "Michael McIntyre", "Peter Kay", "Miranda Hart",
     "Rowan Atkinson as Mr. Bean", "Del Boy", "David Brent", "Alan Partridge", "Basil Fawlty",
     "Nessa from Gavin & Stacey", "Dot Cotton", "Jim Royle", "Vicky Pollard", "Hyacinth Bucket",
-    "Captain Mainwaring", "James Bond", "Hagrid", "Dumbledore", "The King giving his Christmas speech"
+    "Captain Mainwaring", "James Bond", "Hagrid", "Dumbledore", "The King giving his Christmas speech",
+    "Beyoncé", "Taylor Swift", "Elvis Presley", "Dolly Parton", "Lady Gaga",
+    "Arnold Schwarzenegger", "Sylvester Stallone as Rocky", "Marilyn Monroe", "Morgan Freeman", "Oprah Winfrey",
+    "Cristiano Ronaldo", "Homer Simpson", "Donald Duck", "Shrek", "Darth Vader",
+    "Yoda", "Gollum", "Jack Sparrow", "SpongeBob SquarePants", "Scooby-Doo",
+    "Mickey Mouse", "Elsa from Frozen", "Spider-Man", "Forrest Gump", "Santa Claus"
   ].map(prompt => ({ category: "Who am I?", prompt })),
   ...[
     "The Great British Bake Off", "Strictly Come Dancing", "I'm a Celebrity... Get Me Out of Here!",
@@ -89,6 +103,11 @@ const cards = [
     "Blackadder", "The Vicar of Dibley", "The Royle Family", "The Office",
     "Gavin & Stacey", "The Inbetweeners", "Peep Show", "Fleabag",
     "Doctor Who", "Sherlock", "Downton Abbey", "Paddington",
-    "Harry Potter", "Love Actually"
+    "Harry Potter", "Love Actually",
+    "Titanic", "Jaws", "Jurassic Park", "Star Wars", "Frozen",
+    "The Lion King", "Toy Story", "Finding Nemo", "Shrek", "Home Alone",
+    "Ghostbusters", "E.T.", "The Matrix", "Rocky", "Dirty Dancing",
+    "Grease", "Mamma Mia!", "Spider-Man", "Friends", "The Simpsons",
+    "Stranger Things", "Squid Game", "Game of Thrones", "Breaking Bad", "Baywatch"
   ].map(prompt => ({ category: "TV & film", prompt }))
 ];

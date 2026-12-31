@@ -1,6 +1,6 @@
 # Act It Out!
 
-A pocket-sized party game with 250 cards: charades, songs to hum, impressions, and TV & film, with UK-friendly references. Open the page on a phone, reveal a card where only the performer can see it, and follow the rule on the card while everyone else guesses. Tap **Next card** to hide the prompt before passing the phone; the next player taps **Reveal my card**.
+A pocket-sized party game with 325 cards: charades, songs to hum, impressions, and TV & film, with references people in the UK will know. Open the page on a phone, reveal a card where only the performer can see it, and follow the rule on the card while everyone else guesses. Tap **Next card** to hide the prompt before passing the phone; the next player taps **Reveal my card**.
 
 The deck is shuffled and every card is shown once before it reshuffles. No account, server or build step is needed.
 
