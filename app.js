@@ -6,6 +6,12 @@ const cardHint = document.querySelector("#card-hint");
 const action = document.querySelector("#action");
 const controlHint = document.querySelector("#control-hint");
 
+const hints = {
+  "Hum it": "Hum or whistle it. No words or lyrics!",
+  "Who am I?": "Do your best impression. You can talk, but don't say any names.",
+  "TV & film": "Act out the show or film without saying a word."
+};
+
 let deck = [];
 let lastCard;
 let revealed = false;
@@ -32,7 +38,7 @@ action.addEventListener("click", () => {
     number.textContent = "✦";
     symbol.textContent = "✳";
     prompt.textContent = card.prompt;
-    cardHint.textContent = "Act it out without saying a word.";
+    cardHint.textContent = hints[card.category] ?? "Act it out without saying a word.";
     action.innerHTML = 'Next card <span aria-hidden="true">↗</span>';
     controlHint.textContent = "Tap next before passing the phone.";
   } else {

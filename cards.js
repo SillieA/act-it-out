@@ -44,5 +44,51 @@ const cards = [
     "Tiptoeing past a sleeping giant", "Shrinking smaller and smaller", "Testing a magic wand",
     "Travelling through a time machine", "Riding a very stubborn unicorn", "A ghost trying to scare someone",
     "An alien trying human food", "Running from a swarm of imaginary bees"
-  ].map(prompt => ({ category: "Make-believe", prompt }))
+  ].map(prompt => ({ category: "Make-believe", prompt })),
+  ...[
+    "Mr. Brightside – The Killers", "Wonderwall – Oasis", "Don't Look Back in Anger – Oasis",
+    "Sweet Caroline – Neil Diamond", "Angels – Robbie Williams", "Let Me Entertain You – Robbie Williams",
+    "Wannabe – Spice Girls", "Spice Up Your Life – Spice Girls", "Reach – S Club 7",
+    "Don't Stop Movin' – S Club 7", "5, 6, 7, 8 – Steps", "Tragedy – Steps",
+    "Never Forget – Take That", "Shine – Take That", "Bohemian Rhapsody – Queen",
+    "Don't Stop Me Now – Queen", "We Will Rock You – Queen", "Hey Jude – The Beatles",
+    "Yellow Submarine – The Beatles", "I'm Still Standing – Elton John", "Valerie – Amy Winehouse",
+    "Someone Like You – Adele", "Shape of You – Ed Sheeran", "Shake It Off – Taylor Swift",
+    "Uptown Funk – Mark Ronson", "Dancing On My Own – Calum Scott", "Freed from Desire – Gala",
+    "Three Lions (Football's Coming Home)", "Vindaloo – Fat Les", "Is This the Way to Amarillo – Tony Christie",
+    "Come On Eileen – Dexys Midnight Runners", "Chelsea Dagger – The Fratellis", "I Predict a Riot – Kaiser Chiefs",
+    "Parklife – Blur", "Common People – Pulp", "Our House – Madness",
+    "500 Miles – The Proclaimers", "Agadoo – Black Lace", "Never Gonna Give You Up – Rick Astley",
+    "Teenage Dirtbag – Wheatus", "Murder on the Dancefloor – Sophie Ellis-Bextor", "Dakota – Stereophonics",
+    "Fairytale of New York – The Pogues", "Merry Christmas Everybody – Slade", "Last Christmas – Wham!",
+    "The EastEnders theme", "The Coronation Street theme", "The Match of the Day theme",
+    "The Doctor Who theme", "The Countdown clock music"
+  ].map(prompt => ({ category: "Hum it", prompt })),
+  ...[
+    "David Attenborough", "Gordon Ramsay", "Mary Berry", "Paul Hollywood", "Claudia Winkleman",
+    "Ant and Dec", "Simon Cowell", "Craig Revel Horwood", "Bruce Forsyth", "Alan Carr",
+    "Graham Norton", "Stacey Solomon", "Gemma Collins", "Danny Dyer", "Alison Hammond",
+    "Rylan Clark", "Jeremy Clarkson", "James May", "Bear Grylls", "Steve Irwin",
+    "David Beckham", "Harry Kane", "Gary Lineker", "Tom Daley", "Usain Bolt",
+    "Liam Gallagher", "Freddie Mercury", "Mick Jagger", "Adele", "Ed Sheeran",
+    "Cheryl", "Robbie Williams", "Michael McIntyre", "Peter Kay", "Miranda Hart",
+    "Rowan Atkinson as Mr. Bean", "Del Boy", "David Brent", "Alan Partridge", "Basil Fawlty",
+    "Nessa from Gavin & Stacey", "Dot Cotton", "Jim Royle", "Vicky Pollard", "Hyacinth Bucket",
+    "Captain Mainwaring", "James Bond", "Hagrid", "Dumbledore", "The King giving his Christmas speech"
+  ].map(prompt => ({ category: "Who am I?", prompt })),
+  ...[
+    "The Great British Bake Off", "Strictly Come Dancing", "I'm a Celebrity... Get Me Out of Here!",
+    "Love Island", "The Traitors", "Taskmaster", "Gogglebox", "Bargain Hunt",
+    "Antiques Roadshow", "Countdown", "The Chase", "Pointless",
+    "Who Wants to Be a Millionaire?", "Deal or No Deal", "MasterChef", "Dragons' Den",
+    "The Apprentice", "Supermarket Sweep", "The Cube", "Robot Wars",
+    "Gladiators", "Catchphrase", "Blind Date", "The Generation Game",
+    "Come Dine with Me", "DIY SOS", "Grand Designs", "Homes Under the Hammer",
+    "Blue Peter", "Teletubbies", "Postman Pat", "Bob the Builder",
+    "Wallace & Gromit", "Peppa Pig", "Only Fools and Horses", "Fawlty Towers",
+    "Blackadder", "The Vicar of Dibley", "The Royle Family", "The Office",
+    "Gavin & Stacey", "The Inbetweeners", "Peep Show", "Fleabag",
+    "Doctor Who", "Sherlock", "Downton Abbey", "Paddington",
+    "Harry Potter", "Love Actually"
+  ].map(prompt => ({ category: "TV & film", prompt }))
 ];
