@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  background: #f8f4ec;
+  color: #242a25;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 3px solid #d65138; outline-offset: 4px; }
+.app { min-height: 100svh; max-width: 1200px; margin: auto; padding: 0 32px; display: flex; flex-direction: column; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: 27px 0; border-bottom: 1px solid #dcd8cc; }
+.brand { color: inherit; text-decoration: none; font-weight: 800; font-size: 15px; letter-spacing: .03em; }
+.brand-icon { display: inline-grid; place-items: center; background: #d65b40; color: white; width: 30px; height: 30px; border-radius: 50%; margin-right: 7px; font-size: 19px; }
+.header-note, footer { font-size: 10px; font-weight: 800; letter-spacing: .15em; color: #85877c; }
+.game { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 50px 0 48px; }
+.eyebrow { color: #d45e43; font-size: 10px; letter-spacing: .17em; font-weight: 800; margin: 0 0 14px; }
+.eyebrow span { font-size: 8px; margin-right: 5px; }
+h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 58px); line-height: 1.03; letter-spacing: -.025em; margin: 0; }
+h1 em { color: #d65b40; font-weight: 400; }
+.intro > p:last-child { color: #777a70; font-size: 14px; line-height: 1.55; margin: 15px 0 0; }
+.card-wrap { position: relative; width: min(100%, 390px); margin: 34px 0 0; }
+.card-wrap::before { content: ""; position: absolute; inset: 8px -7px -8px 7px; background: #e8bc5c; border: 1.5px solid #242a25; border-radius: 16px; transform: rotate(3deg); }
+.card { position: relative; display: flex; flex-direction: column; min-height: 290px; background: #d65b40; color: #fffaf0; border: 1.5px solid #242a25; border-radius: 16px; padding: 22px 23px 19px; box-shadow: 0 14px 28px #34281d1a; }
+.card-top, .card-bottom { display: flex; align-items: center; justify-content: space-between; font-size: 10px; font-weight: 800; letter-spacing: .13em; }
+.card-number { font-size: 16px; }
+.card-content { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 19px 0; }
+.card-symbol { font-family: Georgia, serif; font-size: 29px; line-height: 1; opacity: .8; }
+.prompt { font-family: Georgia, serif; font-size: clamp(31px, 7vw, 42px); line-height: 1.08; margin: 12px 0 0; overflow-wrap: anywhere; }
+.card-hint { max-width: 240px; color: #ffe4d7; font-size: 12px; line-height: 1.5; margin: 13px 0 0; }
+.card-bottom { border-top: 1px solid #ffffff50; padding-top: 13px; font-size: 9px; }
+.card-decoration { position: absolute; z-index: 1; color: #d9a83b; font-size: 29px; pointer-events: none; }
+.decoration-one { left: -38px; top: 42px; }
+.decoration-two { right: -34px; bottom: 34px; color: #647d67; }
+.controls { width: min(100%, 390px); margin-top: 32px; }
+.primary-button { width: 100%; min-height: 58px; border: 1.5px solid #242a25; border-radius: 10px; background: #27382c; color: white; font: 800 14px system-ui, sans-serif; letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 0 #16241a; }
+.primary-button:hover { background: #354e3b; }
+.primary-button:active { transform: translateY(3px); box-shadow: 0 1px 0 #16241a; }
+.primary-button span { margin-left: 9px; font-size: 18px; }
+.control-hint { color: #8b8c81; font-size: 12px; margin: 16px 0 0; }
+footer { display: flex; justify-content: center; gap: 18px; align-items: center; border-top: 1px solid #dcd8cc; padding: 22px 0; }
+footer span:nth-child(2) { color: #d65b40; font-size: 14px; }
+@media (max-width: 480px) {
+  .app { padding: 0 22px; }
+  .header { padding: 18px 0; }
+  .header-note { font-size: 8px; letter-spacing: .1em; }
+  .game { padding: 35px 0 38px; }
+  .card-wrap { width: calc(100% - 14px); margin-top: 29px; }
+  .card { min-height: 270px; }
+  .decoration-one { left: -18px; top: -19px; }
+  .decoration-two { right: -15px; bottom: -19px; }
+}

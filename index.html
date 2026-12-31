@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4ec">
+  <meta name="description" content="A pocket-sized deck of original charades prompts.">
+  <title>Act It Out!</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cards.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <a class="brand" href="./" aria-label="Act It Out home"><span class="brand-icon" aria-hidden="true">✦</span> ACT IT OUT!</a>
+      <span class="header-note">THE POCKET PARTY GAME</span>
+    </header>
+
+    <section class="game" aria-labelledby="title">
+      <div class="intro">
+        <p class="eyebrow"><span aria-hidden="true">●</span> YOUR TURN TO SHINE</p>
+        <h1 id="title">Big actions.<br><em>Even bigger laughs.</em></h1>
+        <p>Pick a card, act it out, and let everyone guess. No talking!</p>
+      </div>
+
+      <div class="card-wrap">
+        <div class="card-decoration decoration-one" aria-hidden="true">✳</div>
+        <div class="card-decoration decoration-two" aria-hidden="true">✦</div>
+        <article class="card" aria-live="polite" aria-atomic="true">
+          <div class="card-top">
+            <span class="card-label" id="card-label">YOUR NEXT CARD</span>
+            <span class="card-number" id="card-number">✦</span>
+          </div>
+          <div class="card-content">
+            <span class="card-symbol" id="card-symbol" aria-hidden="true">?</span>
+            <p class="prompt" id="prompt">Ready for your<br>close-up?</p>
+            <p class="card-hint" id="card-hint">Make sure only the actor can see the screen.</p>
+          </div>
+          <div class="card-bottom"><span>ACT IT OUT!</span><span>✦</span></div>
+        </article>
+      </div>
+
+      <div class="controls">
+        <button class="primary-button" id="action" type="button">Reveal my card <span aria-hidden="true">↗</span></button>
+        <p class="control-hint" id="control-hint">Keep it secret from the guessers!</p>
+      </div>
+    </section>
+
+    <footer><span>MADE FOR GAME NIGHT</span><span>✦</span><span>PASS IT ON</span></footer>
+  </main>
+</body>
+</html>

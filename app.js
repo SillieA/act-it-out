@@ -1,0 +1,48 @@
+const label = document.querySelector("#card-label");
+const number = document.querySelector("#card-number");
+const symbol = document.querySelector("#card-symbol");
+const prompt = document.querySelector("#prompt");
+const cardHint = document.querySelector("#card-hint");
+const action = document.querySelector("#action");
+const controlHint = document.querySelector("#control-hint");
+
+let deck = [];
+let lastCard;
+let revealed = false;
+
+function drawCard() {
+  if (deck.length === 0) {
+    deck = [...cards];
+    for (let i = deck.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+    if (deck.length > 1 && deck[deck.length - 1] === lastCard) {
+      [deck[0], deck[deck.length - 1]] = [deck[deck.length - 1], deck[0]];
+    }
+  }
+  lastCard = deck.pop();
+  return lastCard;
+}
+
+action.addEventListener("click", () => {
+  if (!revealed) {
+    const card = drawCard();
+    label.textContent = card.category.toUpperCase();
+    number.textContent = "✦";
+    symbol.textContent = "✳";
+    prompt.textContent = card.prompt;
+    cardHint.textContent = "Act it out without saying a word.";
+    action.innerHTML = 'Next card <span aria-hidden="true">↗</span>';
+    controlHint.textContent = "Tap next before passing the phone.";
+  } else {
+    label.textContent = "YOUR NEXT CARD";
+    number.textContent = "✦";
+    symbol.textContent = "?";
+    prompt.textContent = "Ready for your close-up?";
+    cardHint.textContent = "Make sure only the actor can see the screen.";
+    action.innerHTML = 'Reveal my card <span aria-hidden="true">↗</span>';
+    controlHint.textContent = "Keep it secret from the guessers!";
+  }
+  revealed = !revealed;
+});
