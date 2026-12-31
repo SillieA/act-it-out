@@ -4,6 +4,8 @@ A pocket-sized party game with 325 cards: charades, songs to hum, impressions, a
 
 The deck is shuffled and every card is shown once before it reshuffles. No account, server or build step is needed.
 
+Cards are colour-coded by task: red for acting (including TV & film), blue for humming, and purple for impressions. The instructions on each card also explain what to do.
+
 ## Run locally
 
 Open `index.html` in a browser. Edit `cards.js` to add or change prompts; each group supplies its category.

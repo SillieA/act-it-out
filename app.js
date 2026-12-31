@@ -1,4 +1,5 @@
 const label = document.querySelector("#card-label");
+const cardElement = document.querySelector(".card");
 const number = document.querySelector("#card-number");
 const symbol = document.querySelector("#card-symbol");
 const prompt = document.querySelector("#prompt");
@@ -35,6 +36,8 @@ action.addEventListener("click", () => {
   if (!revealed) {
     const card = drawCard();
     label.textContent = card.category.toUpperCase();
+    cardElement.dataset.type = card.category === "Hum it" ? "hum"
+      : card.category === "Who am I?" ? "impression" : "act";
     number.textContent = "✦";
     symbol.textContent = "✳";
     prompt.textContent = card.prompt;
@@ -43,6 +46,7 @@ action.addEventListener("click", () => {
     controlHint.textContent = "Tap next before passing the phone.";
   } else {
     label.textContent = "YOUR NEXT CARD";
+    delete cardElement.dataset.type;
     number.textContent = "✦";
     symbol.textContent = "?";
     prompt.textContent = "Ready for your close-up?";
