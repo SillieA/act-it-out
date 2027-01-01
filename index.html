@@ -8,6 +8,7 @@
   <title>Act It Out!</title>
   <link rel="stylesheet" href="style.css">
   <script src="cards.js" defer></script>
+  <script src="kids-cards.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -21,7 +22,15 @@
       <div class="intro">
         <p class="eyebrow"><span aria-hidden="true">●</span> YOUR TURN TO SHINE</p>
         <h1 id="title">Big actions.<br><em>Even bigger laughs.</em></h1>
-        <p>Act, hum or impersonate, and let everyone guess. Follow the rule on your card!</p>
+        <p id="instructions">Act, hum or impersonate, and let everyone guess. Follow the rule on your card!</p>
+      </div>
+
+      <div class="deck-picker">
+        <label for="deck">Choose a deck</label>
+        <select id="deck">
+          <option value="original">Original deck</option>
+          <option value="kids">Kids' deck</option>
+        </select>
       </div>
 
       <div class="card-wrap">

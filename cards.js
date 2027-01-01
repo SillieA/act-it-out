@@ -10,13 +10,13 @@ const cards = [
     "A fish seeing a shark", "A horse trying to use a phone"
   ].map(prompt => ({ category: "Animals", prompt })),
   ...[
-    "Trying to open a stubborn jar", "Walking a very enthusiastic dog", "Putting up a tent in the wind",
+    "Trying to open a stuck jar", "Walking a very enthusiastic dog", "Putting up a tent in the wind",
     "Eating spaghetti on a first date", "Finding a spider in the bath", "Getting gum stuck on your shoe",
     "Taking a selfie with a tall friend", "Trying to catch a runaway hat", "Carrying too many shopping bags",
     "Falling asleep on the bus", "Trying to fold a fitted sheet", "Chasing a ping-pong ball",
     "Squeezing into tight jeans", "Opening an umbrella indoors", "Trying to remove a sticky label",
     "Building a wonky sandcastle", "Treading on a toy brick", "Trying to catch a mosquito",
-    "Blowing up a stubborn balloon", "Getting tangled in headphones"
+    "Blowing up a balloon", "Getting tangled in headphones"
   ].map(prompt => ({ category: "Everyday chaos", prompt })),
   ...[
     "A chef tasting a very spicy soup", "A detective finding a surprising clue", "A magician whose trick goes wrong",
@@ -42,7 +42,7 @@ const cards = [
     "Turning into a werewolf", "Escaping from quicksand", "Waking up as a giant",
     "Flying with a broken superhero cape", "Fighting an invisible dragon", "Being pulled up by a UFO",
     "Tiptoeing past a sleeping giant", "Shrinking smaller and smaller", "Testing a magic wand",
-    "Travelling through a time machine", "Riding a very stubborn unicorn", "A ghost trying to scare someone",
+    "Travelling through a time machine", "Riding a unicorn that won't move", "A ghost trying to scare someone",
     "An alien trying human food", "Running from a swarm of imaginary bees"
   ].map(prompt => ({ category: "Make-believe", prompt })),
   ...[

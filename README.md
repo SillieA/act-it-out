@@ -2,13 +2,15 @@
 
 A pocket-sized party game with 325 cards: charades, songs to hum, impressions, and TV & film, with references people in the UK will know. Open the page on a phone, reveal a card where only the performer can see it, and follow the rule on the card while everyone else guesses. Tap **Next card** to hide the prompt before passing the phone; the next player taps **Reveal my card**.
 
-The deck is shuffled and every card is shown once before it reshuffles. No account, server or build step is needed.
+Choose the **Kids' deck** for simple, funny actions to act out without talking, with no songs or famous people. Switching decks hides the current card and starts a fresh shuffle. Within a deck, every card is shown once before it reshuffles. No account, server or build step is needed.
 
 Cards are colour-coded by task: red for acting (including TV & film), blue for humming, and purple for impressions. The instructions on each card also explain what to do.
 
 ## Run locally
 
-Open `index.html` in a browser. Edit `cards.js` to add or change prompts; each group supplies its category.
+Open `index.html` in a browser. Edit `cards.js` for the original deck or `kids-cards.js` for the kids' deck.
+
+Run `node test.js` to check deck switching and shuffling.
 
 ## Publish on GitHub Pages
 
